@@ -1,0 +1,49 @@
+/* تنسيق الصفحة بالكامل */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* الصندوق الذي يحتوي على العناصر */
+.container {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* تنسيق الأزرار الأساسي */
+.btn {
+  background-color: #007BFF;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  margin: 10px 5px;
+  transition: background-color 0.3s ease;
+}
+
+/* تغيير لون الزر عند تمرير الماوس */
+.btn:hover {
+  background-color: #0056b3;
+}
+
+/* لون مختلف للزر الثاني */
+.btn-secondary {
+  background-color: #28a745;
+}
+
+.btn-secondary:hover {
+  background-color: #1e7e34;
+}
